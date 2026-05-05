@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TP02 First Android App</string>
+    <string name="home_title">Bienvenue sur ma première application Android</string>
+    <string name="home_subtitle">Application développée avec Kotlin</string>
+    <string name="home_initial_message">Cliquez sur le bouton pour démarrer.</string>
+    <string name="home_success_message">Bravo, l’interaction Kotlin fonctionne !</string>
+    <string name="button_start">Commencer</string>
+    <string name="toast_button_clicked">Bouton cliqué avec succès</string>
+
+    <string name="button_reset">Réinitialiser</string>
+    <string name="text_counter">Nombre de clics : %1$d</string>
+    <string name="toast_button_reset">Compteur réinitialisé</string>
+</resources>
